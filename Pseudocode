@@ -1,1 +1,97 @@
+--------------------------------------------------------
+Pseudocode 1
+--------------------------------------------------------
+Declare string variable userText
 
+Print: "Please input lower case text without any digits."
+Have the user type their input
+	Example: "hello world"
+Check user input for digits
+	If there are numbers, output: "I said no digits, jerk!"
+Update userText to the user input
+Convert any lower case letters in userText into upper case letters
+Update userText
+Print userText
+	Example: "HELLO WORLD"
+--------------------------------------------------------
+Pseudocode 2
+--------------------------------------------------------
+Declare integer variable numOne = 0
+Declare integer variable numTwo = 0
+Declare integer variable numTotal = 0
+
+Print: "Input your first number: "
+	Have the user type their input
+	update numOne to user input
+Check user input for letters
+	If there are letter, output: "No letters"
+Print: "Input your second  number: "
+	Have the user type their input
+	update numTwo to user input
+Check user input for letters
+	If there are letter, output: "No letters"
+Update numTotal = numOne + numTwo 
+Print numTotal
+--------------------------------------------------------
+Pseudocode 3
+--------------------------------------------------------
+Declare array numberArray
+Declare integer variable arrayNum = 0
+Declare integer variable numTotal = 0
+Declare integer variable numAmount = 0
+
+Print: "How many numbers are we adding?"
+	Have the user type their input
+	update numAmount to user input
+While arrayNum < numAmount
+	Print: "Input number " arrayNum + 1 ": "
+	Have the user type their input
+	Check user input for letters
+		If there are letter, output: "No letters"
+	Update numberArray[arrayNum] to user input
+	Update arrayNum += 1
+Declare integer variable i = 0, While i < numAmount
+	Update numTotal += numberArray[i]
+	Update i += 1
+Print: "Your total is " numTotal
+--------------------------------------------------------
+Pseudocode 4
+--------------------------------------------------------
+Declare integer variable minNum = 0
+Declare integer variable maxNum = 0
+Declare integer variable randomNum = 0
+Declare boolean variable playAgain = True 
+
+Print: "Input maximum number to randomize"
+	Have the user type their input
+	Check user input for letters
+		If there are letter, output: "No letters"
+	update maxNum to user input
+While playAgain = True
+	Create a random number from minNum to maxNum
+	Update randomNum to this number
+	Print: "Your random number is: " randomNum
+	Print: "Would you like to play again? Y/N"
+	If user inputs N
+		Update playAgain = False
+--------------------------------------------------------
+Pseudocode 5
+--------------------------------------------------------
+Declare integer variable numAmount = 10
+Declare integer variable minNum = 1
+Declare integer variable maxNum = 100
+Declare integer variable randomNum = 0
+Declare integer variable leftNum = 0
+Declare integer variable rightNum = 0
+
+Declare integer variable i = 1, While i <= numAmount
+	Create a random number from minNum to maxNum
+	Update randomNum to this number
+	If randomNum is even using %
+		Print: "Number: " randomNum " is RIGHT"
+		Update rightNum += 1
+	Else
+		Print: "Number: " randomNum " is LEFT"
+		Update leftNum += 1
+	Update i += 1
+Print how many numbers were RIGHT and how many were LEFT
